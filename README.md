@@ -4,7 +4,7 @@ Layanan backend REST API dan panel kontrol berbasis web yang dibangun menggunaka
 
 * **Pengembang:** Muhamad Rayhan Ramadhansyah
 * **NIM / Kelas:** 1124160086 / TI24-P SE 2
-* **Program Studi:** Teknik Informatika (Software Engineering) — Institut Bina Sarana Global
+* **Program Studi:** Teknik Informatika (Software Engineering 2)
 
 ---
 
