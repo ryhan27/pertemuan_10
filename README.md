@@ -171,3 +171,6 @@ notification_api/
 
 ## Catatan Keamanan
 File `.env` dan `service-account.json` menyimpan kredensial rahasia aplikasi serta akses kunci proyek Firebase. Keduanya telah dikecualikan melalui `.gitignore` agar tidak ikut terunggah ke repository publik.
+
+## Bukti Pengujian
+![Tampilan Aplikasi](notif.png)
