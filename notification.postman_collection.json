@@ -1,0 +1,116 @@
+{
+  "info": {
+    "_postman_id": "409e85af-89f9-4bb1-b48c-fdcc0979d24f",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60327375",
+    "_collection_link": "https://go.postman.co/collection/60327375-409e85af-89f9-4bb1-b48c-fdcc0979d24f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Folder",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"email\": \"muhamadrayhanramadhansyah80@gmail.com\",\r\n\"password\": \"123456\",\r\n\"returnSecureToken\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key={{google_api_key_148f}}",
+              "protocol": "https",
+              "host": [
+                "identitytoolkit",
+                "googleapis",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "accounts:signInWithPassword"
+              ],
+              "query": [
+                {
+                  "key": "key",
+                  "value": "{{google_api_key_148f}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"idToken\": \"eyJhbGciOiJSUzI1NiIsImtpZCI6IjgxODA1ZTc2ZmQ1ZmEyZmQ5MWMyYmIzOWU0YjdlZjA1NDY5YmRkY2UiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vbG9naW4tZmlyZWJhc2UtNTljMDkiLCJhdWQiOiJsb2dpbi1maXJlYmFzZS01OWMwOSIsImF1dGhfdGltZSI6MTc5NTQ4OTQ3OCwidXNlcl9pZCI6IlJMZDdEa2FTNHZRWE45TGhqUzB4MTVBekp3WjIiLCJzdWIiOiJSTGQ3RGthUzR2UVhOOUxoalMweDE1QXpKd1oyIiwiaWF0IjoxNzk1NDg5NDc4LCJleHAiOjE3OTU0OTMwNzgsImVtYWlsIjoibXVoYW1hZHJheWhhbnJhbWFkaGFuc3lhaDgwQGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJtdWhhbWFkcmF5aGFucmFtYWRoYW5zeWFoODBAZ21haWwuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.IkJZlU0La9-QxdDcN4gtn2_hxlCQyWV_CDUdeD9s9fSmT7DsnD9UjA_4WwjaHUzdgbyW0AZnxKobAzjFo4Ow0lcx_p-yeNX0YxL5tTX42ZbGtP8w6gwOK0uFU9RPj-T55c6BgZioTOfgJf_wW3u_pshVxlW_Bt8eCSko4FUu14texQkwsI7iWkv-IFKmPmGkIlFcFAJlRrSahneFBD6U8qMJPe23cp-RNio8M6c_3fGUYoF80GDH7_a3P93NXIZx-TG0MyXfodbHebHN2B--98idj2ywoTXEP93CvgODmg5FstXI3SPf16AsJhYGl561QAhIWGPAMVZGNRO6pcfWkQ\",\r\n    \r\n    \"displayName\":\"APPS\",\r\n    \"photoUrl\":\"https://share.google/7rucC0aBNEIVQdBOw\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://identitytoolkit.googleapis.com/v1/accounts:update?key={{google_api_key_148f}}",
+              "protocol": "https",
+              "host": [
+                "identitytoolkit",
+                "googleapis",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "accounts:update"
+              ],
+              "query": [
+                {
+                  "key": "key",
+                  "value": "{{google_api_key_148f}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "HTTP Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "google_api_key_148f",
+      "secret": true
+    }
+  ]
+}
